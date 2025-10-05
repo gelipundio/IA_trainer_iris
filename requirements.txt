@@ -1,0 +1,12 @@
+# Core machine learning libraries
+scikit-learn>=1.1.0
+numpy>=1.21.0
+
+# Optional: For better performance and additional features
+pandas>=1.3.0
+matplotlib>=3.5.0
+seaborn>=0.11.0
+
+# Development dependencies (optional)
+jupyter>=1.0.0
+ipykernel>=6.0.0
